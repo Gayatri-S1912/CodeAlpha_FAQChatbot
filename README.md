@@ -27,4 +27,4 @@ python chatbot.py
 
 ## Author
 
-Bhagyashri Birhade
+Gayatri Shingote
